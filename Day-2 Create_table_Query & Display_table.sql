@@ -1,9 +1,5 @@
--- Create table Command
-create table cars(
-brand varchar(255),
-model varhcar(255),
-year int
-);
-
--- To display the table
+--Inserting in the table Query
+insert into cars(brand, model,year)
+values ('Ford','Mustang',1964);
+-- Display Query
 Select * from cars;
